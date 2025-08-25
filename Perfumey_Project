@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>perfumy</title>
+        <link rel="stylesheet" href="style.css">
+    </head>
+    <body>
+        <div class="header">
+            <nav>
+                <h1>perfumy</h1>
+                <ul>
+                    <li>home |</li>
+                    <li>products |</li>
+                    <li>about |</li>
+                    <li>contact</li>
+                </ul>
+            </nav>
+
+        </div>
+        <div class="searchbar">
+            <input placeholder="search">
+        </div>
+        <div class="products">
+            <div class="box">
+                <img src="perfume1.jpg" width="100px">
+                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Voluptatum dolores vitae sunt rerum, itaque a repellendus omnis? Ullam fuga voluptatibus, nobis expedita pariatur architecto quaerat hic atque, cupiditate alias cum?
+
+                </p>
+            </div>
+            <div class="box">
+                <img src="perfume2.jpg" width="100px">
+                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Voluptatum dolores vitae sunt rerum, itaque a repellendus omnis? Ullam fuga voluptatibus, nobis expedita pariatur architecto quaerat hic atque, cupiditate alias cum?
+
+                </p>
+            </div>
+            <div class="box">
+                <img src="perfume3.jpg" width="100px">
+                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Voluptatum dolores vitae sunt rerum, itaque a repellendus omnis? Ullam fuga voluptatibus, nobis expedita pariatur architecto quaerat hic atque, cupiditate alias cum?
+
+                </p>
+            </div>
+        </div>
+        <div class="about">
+            <h1>about us</h1>
+            <p>Lorem ipsum dolor, sit amet consectetur adipisicing elit. Ratione ipsum voluptate sed doloremque aut expedita enim sapiente blanditiis dolorum? Perspiciatis quibusdam deserunt, mollitia dolor illum quo eius, porro et deleniti tenetur enim nam perferendis! Quisquam aliquam odit exercitationem voluptatum laboriosam magni numquam sequi eaque saepe inventore dolores incidunt praesentium omnis ab ipsum placeat esse ducimus, iste adipisci delectus consectetur optio expedita porro? Asperiores nulla ex commodi. Rem perspiciatis error fugiat repudiandae, omnis commodi deserunt iusto, hic at voluptatibus eius assumenda tenetur veniam molestiae, velit inventore sapiente. Facilis rem sed repellendus tempora aspernatur repellat recusandae dolore voluptas expedita, ut ullam dolorum.</p>
+        </div>
+        <div class="contact">
+            <h4>contact</h4>
+            <p>1234567</p>
+            <p>kjcgiu@jjkhh</p>
+            <p style="margin-top:20px;font-size:10px;">Lorem ipsum dolor sit amet consectetur adipisicing elit. Cupiditate repellendus dolores quod assumenda voluptate aperiam earum optio temporibus explicabo. Voluptates, veniam provident facere corporis, perspiciatis odit quas magni nisi nesciunt unde, iure earum dolorum. In, blanditiis iusto incidunt, facere cum ex sunt deserunt soluta ipsum nisi laudantium sapiente praesentium expedita.</p>
+        </div>
+    </body>
+</html>
+
+
+
+*{
+    margin:0;
+    padding:0;
+}
+nav{
+    background-color:black;
+    color:white;
+    padding:20px;
+}
+li,ul,h1{
+    display:inline;
+}
+ul{
+    margin-left:60%;
+}
+li{
+    color:gray;
+    cursor: pointer;
+}
+li:hover{
+    color:white;
+}
+input{
+    padding:10px;
+    width:70%;
+}
+.searchbar{
+    margin:50px;
+    text-align:center;
+}
+.box{
+    border-color: black;
+    border-width: 2px;
+    border-style: solid;
+    display: inline-block;
+    width:220px;
+}
+.products{
+    text-align:center;
+}
+.box:hover{
+    background:black;
+    color:white;
+}
+.about{
+    text-align:center;
+    margin:20px;
+    padding:20px;
+}
+.contact{
+    text-align:center;
+    background-color: black;
+    color: white;
+    padding: 50px;
+}
